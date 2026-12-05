@@ -15,6 +15,7 @@ Each episode folder has the story, the real names, and a small starter kit you c
 |---|---|---|---|---|
 | 1 | Chat vs Cowork: who should you hire? | Coming soon | [Article](https://www.caner.win/blog/dr-sage-and-mr-done-claude-chat-vs-cowork) | [ep01-chat-vs-cowork](ep01-chat-vs-cowork/) (placeholder) |
 | 2 | Give Mr. Done a Warehouse | [YouTube](https://youtu.be/LSm6RFpHfeM) | [Article](https://www.caner.win/blog/dr-sage-and-mr-done-claude-cowork-project-folder) | [ep02-warehouse](ep02-warehouse/) |
+| 3 | Mr. Done Brings in the Contractors | [YouTube](https://youtu.be/YP17vCB8zRU) | [Article](https://www.caner.win/blog/dr-sage-and-mr-done-claude-cowork-connectors) | [ep03-contractors](ep03-contractors/) |
 
 🌐 [www.caner.win](https://www.caner.win)
 
